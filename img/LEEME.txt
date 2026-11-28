@@ -1,0 +1,1 @@
+Carpeta reservada para imágenes propias del proyecto. Actualmente las tarjetas usan imágenes externas.
