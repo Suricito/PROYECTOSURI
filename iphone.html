@@ -1,54 +1,456 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hamburguesas y platos | Suri's OrderNow</title><meta name="description" content="Suri's OrderNow, pide tus platos favoritos online.">
-<link rel="stylesheet" href="css/style.css"></head><body>
+<html lang="es">
 
-<header class="header">
- <div class="header__container">
-  <a href="index.html" class="header__logo"><span class="header__logo-white">Suri's</span><span class="header__logo-yellow">OrderNow</span></a>
-  <form class="header__search" id="searchForm">
-   <input class="header__search-input" id="searchInput" type="search" placeholder="Buscar restaurantes, platos o cocinas..." aria-label="Buscar productos">
-   <button class="header__search-button" type="submit" aria-label="Buscar"><svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="2.5"/><path d="M16 16L21 21" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
-  </form>
-  <nav class="header__actions">
-   <div class="header__auth"><a class="header__auth-link" href="login.html">Inicia sesión</a><span>|</span><a class="header__auth-link" href="registro.html">Regístrate</a></div>
-   <a class="header__icon" href="favoritos.html" aria-label="Favoritos">♡ <span>Favoritos</span></a>
-   <a class="header__icon" href="carrito.html" aria-label="Carrito">🛒 <span>Carrito</span><b class="header__cart-count" id="cartCount">0</b></a>
-  </nav>
- </div>
-</header>
-<nav class="main-nav"><div class="main-nav__inner">
- <a href="index.html">Inicio</a><a href="ipad.html">Combos</a><a href="iphone.html">Hamburguesas</a><a href="mac.html">Bebidas y extras</a><a href="favoritos.html">Mis favoritos</a>
-</div></nav>
-<main class="page-main"><div class="container"><div class="page-intro"><span class="eyebrow">Nuestro menú</span><h1>Hamburguesas y platos</h1><p>Sabores preparados para satisfacer tus antojos.</p></div>
-<div class="filter-row"><button class="filter-chip active" data-filter="all">Todos</button><button class="filter-chip" data-filter="hamburguesa">Hamburguesas</button><button class="filter-chip" data-filter="combo">Combos</button><button class="filter-chip" data-filter="bebida">Bebidas y extras</button></div>
-<div class="product-grid"><article class="product-card" data-product-card data-name="hamburguesa clásica">
- <div class="product-card__image"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80" alt="Hamburguesa clásica" loading="lazy"><span class="product-card__tag">Más pedido</span></div>
- <div class="product-card__body"><h3>Hamburguesa clásica</h3><p class="product-card__desc">Carne a la parrilla, queso, lechuga y salsa especial.</p>
- <div class="product-card__bottom"><span class="price">Bs 28</span><div class="product-card__actions">
- <button class="icon-btn" data-favorite="p1" aria-label="Añadir a favoritos">♡</button><button class="btn" data-add="p1" style="padding:8px 12px;font-size:.78rem">Añadir</button>
- </div></div></div></article><article class="product-card" data-product-card data-name="doble cheeseburger">
- <div class="product-card__image"><img src="https://images.unsplash.com/photo-1553979459-d2229ba7433a?auto=format&fit=crop&w=800&q=80" alt="Doble cheeseburger" loading="lazy"><span class="product-card__tag">Favorito</span></div>
- <div class="product-card__body"><h3>Doble cheeseburger</h3><p class="product-card__desc">Doble carne, doble queso y pan tostado.</p>
- <div class="product-card__bottom"><span class="price">Bs 38</span><div class="product-card__actions">
- <button class="icon-btn" data-favorite="p2" aria-label="Añadir a favoritos">♡</button><button class="btn" data-add="p2" style="padding:8px 12px;font-size:.78rem">Añadir</button>
- </div></div></div></article><article class="product-card" data-product-card data-name="pollo crispy">
- <div class="product-card__image"><img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=800&q=80" alt="Pollo crispy" loading="lazy"><span class="product-card__tag">Nuevo</span></div>
- <div class="product-card__body"><h3>Pollo crispy</h3><p class="product-card__desc">Pollo crujiente con acompañamiento.</p>
- <div class="product-card__bottom"><span class="price">Bs 34</span><div class="product-card__actions">
- <button class="icon-btn" data-favorite="p6" aria-label="Añadir a favoritos">♡</button><button class="btn" data-add="p6" style="padding:8px 12px;font-size:.78rem">Añadir</button>
- </div></div></div></article><article class="product-card" data-product-card data-name="pizza personal">
- <div class="product-card__image"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80" alt="Pizza personal" loading="lazy"></div>
- <div class="product-card__body"><h3>Pizza personal</h3><p class="product-card__desc">Masa horneada, queso y salsa de tomate.</p>
- <div class="product-card__bottom"><span class="price">Bs 32</span><div class="product-card__actions">
- <button class="icon-btn" data-favorite="p5" aria-label="Añadir a favoritos">♡</button><button class="btn" data-add="p5" style="padding:8px 12px;font-size:.78rem">Añadir</button>
- </div></div></div></article></div></div></main>
-<footer class="footer"><div class="container">
- <div class="footer__grid">
-  <div><div class="footer__brand">Suri's<span>OrderNow</span></div><p>Tu antojo, a un clic de distancia. Descubre sabores, elige tus favoritos y disfruta.</p></div>
-  <div><h3>Explora</h3><ul><li><a href="index.html">Inicio</a></li><li><a href="ipad.html">Combos</a></li><li><a href="iphone.html">Hamburguesas</a></li><li><a href="mac.html">Bebidas y extras</a></li></ul></div>
-  <div><h3>Mi cuenta</h3><ul><li><a href="login.html">Iniciar sesión</a></li><li><a href="registro.html">Crear cuenta</a></li><li><a href="favoritos.html">Favoritos</a></li><li><a href="carrito.html">Carrito</a></li></ul></div>
- </div><div class="footer__bottom">© 2026 Suri's OrderNow. Proyecto demostrativo de tienda online.</div>
-</div></footer>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<script src="scripts/main.js"></script></body></html>
+    <title>Hamburguesas y platos | Suri's OrderNow</title>
+
+    <meta name="description" content="Descubre hamburguesas y platos deliciosos en Suri's OrderNow.">
+
+    <!-- CONEXION CON CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="header__container">
+
+            <!-- LOGO -->
+            <a href="index.html" class="header__logo">
+                <span class="header__logo-white">Suri's</span>
+                <span class="header__logo-yellow">OrderNow</span>
+            </a>
+
+            <!-- BUSCADOR -->
+            <form class="header__search" id="searchForm">
+
+                <input
+                    class="header__search-input"
+                    id="searchInput"
+                    type="search"
+                    placeholder="Buscar restaurantes, platos o cocinas..."
+                    aria-label="Buscar productos">
+
+                <button
+                    class="header__search-button"
+                    type="submit"
+                    aria-label="Buscar">
+
+                    <svg viewBox="0 0 24 24" fill="none">
+
+                        <circle
+                            cx="10.8"
+                            cy="10.8"
+                            r="6.8"
+                            stroke="currentColor"
+                            stroke-width="2.5"/>
+
+                        <path
+                            d="M16 16L21 21"
+                            stroke="currentColor"
+                            stroke-width="2.5"
+                            stroke-linecap="round"/>
+
+                    </svg>
+
+                </button>
+
+            </form>
+
+            <!-- ACCIONES -->
+            <nav class="header__actions">
+
+                <div class="header__auth">
+
+                    <a class="header__auth-link" href="login.html">
+                        Inicia sesión
+                    </a>
+
+                    <span>|</span>
+
+                    <a class="header__auth-link" href="registro.html">
+                        Regístrate
+                    </a>
+
+                </div>
+
+                <a class="header__icon" href="favoritos.html">
+                    ♡ <span>Favoritos</span>
+                </a>
+
+                <a class="header__icon" href="carrito.html">
+                    🛒 <span>Carrito</span>
+                    <b class="header__cart-count" id="cartCount">0</b>
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- MENU DE NAVEGACION -->
+    <nav class="main-nav">
+
+        <div class="main-nav__inner">
+
+            <a href="index.html">Inicio</a>
+            <a href="ipad.html">Combos</a>
+            <a href="iphone.html">Hamburguesas</a>
+            <a href="mac.html">Bebidas y extras</a>
+            <a href="favoritos.html">Mis favoritos</a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="page-main">
+
+        <div class="container">
+
+            <!-- TITULO -->
+            <div class="page-intro">
+
+                <span class="eyebrow">Nuestro menú</span>
+
+                <h1>Hamburguesas y platos</h1>
+
+                <p>
+                    Sabores preparados para satisfacer tus antojos.
+                </p>
+
+            </div>
+
+
+            <!-- FILTROS -->
+            <div class="filter-row">
+
+                <button class="filter-chip active" data-filter="all">
+                    Todos
+                </button>
+
+                <button class="filter-chip" data-filter="hamburguesa">
+                    Hamburguesas
+                </button>
+
+                <button class="filter-chip" data-filter="combo">
+                    Combos
+                </button>
+
+                <button class="filter-chip" data-filter="bebida">
+                    Bebidas y extras
+                </button>
+
+            </div>
+
+
+            <!-- PRODUCTOS -->
+            <div class="product-grid">
+
+
+                <!-- PRODUCTO 1: HAMBURGUESA CLASICA -->
+                <article
+                    class="product-card"
+                    data-product-card
+                    data-name="hamburguesa clásica">
+
+                    <div class="product-card__image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
+                            alt="Hamburguesa clásica"
+                            loading="lazy">
+
+                        <span class="product-card__tag">
+                            Más pedido
+                        </span>
+
+                    </div>
+
+                    <div class="product-card__body">
+
+                        <h3>Hamburguesa clásica</h3>
+
+                        <p class="product-card__desc">
+                            Carne a la parrilla, queso, lechuga y salsa especial.
+                        </p>
+
+                        <div class="product-card__bottom">
+
+                            <span class="price">Bs 28</span>
+
+                            <div class="product-card__actions">
+
+                                <button
+                                    class="icon-btn"
+                                    data-favorite="p1"
+                                    aria-label="Añadir a favoritos">
+                                    ♡
+                                </button>
+
+                                <button
+                                    class="btn"
+                                    data-add="p1"
+                                    style="padding:8px 12px;font-size:.78rem">
+                                    Añadir
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCTO 2: DOBLE CHEESEBURGER -->
+                <article
+                    class="product-card"
+                    data-product-card
+                    data-name="doble cheeseburger">
+
+                    <div class="product-card__image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1553979459-d2229ba7433a?auto=format&fit=crop&w=800&q=80"
+                            alt="Doble cheeseburger"
+                            loading="lazy">
+
+                        <span class="product-card__tag">
+                            Favorito
+                        </span>
+
+                    </div>
+
+                    <div class="product-card__body">
+
+                        <h3>Doble cheeseburger</h3>
+
+                        <p class="product-card__desc">
+                            Doble carne, doble queso y pan tostado.
+                        </p>
+
+                        <div class="product-card__bottom">
+
+                            <span class="price">Bs 38</span>
+
+                            <div class="product-card__actions">
+
+                                <button
+                                    class="icon-btn"
+                                    data-favorite="p2"
+                                    aria-label="Añadir a favoritos">
+                                    ♡
+                                </button>
+
+                                <button
+                                    class="btn"
+                                    data-add="p2"
+                                    style="padding:8px 12px;font-size:.78rem">
+                                    Añadir
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCTO 3: POLLO CRISPY -->
+                <article
+                    class="product-card"
+                    data-product-card
+                    data-name="pollo crispy">
+
+                    <div class="product-card__image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=800&q=80"
+                            alt="Pollo crispy"
+                            loading="lazy">
+
+                        <span class="product-card__tag">
+                            Nuevo
+                        </span>
+
+                    </div>
+
+                    <div class="product-card__body">
+
+                        <h3>Pollo crispy</h3>
+
+                        <p class="product-card__desc">
+                            Pollo crujiente con acompañamiento.
+                        </p>
+
+                        <div class="product-card__bottom">
+
+                            <span class="price">Bs 34</span>
+
+                            <div class="product-card__actions">
+
+                                <button
+                                    class="icon-btn"
+                                    data-favorite="p6"
+                                    aria-label="Añadir a favoritos">
+                                    ♡
+                                </button>
+
+                                <button
+                                    class="btn"
+                                    data-add="p6"
+                                    style="padding:8px 12px;font-size:.78rem">
+                                    Añadir
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCTO 4: PIZZA PERSONAL -->
+                <article
+                    class="product-card"
+                    data-product-card
+                    data-name="pizza personal">
+
+                    <div class="product-card__image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80"
+                            alt="Pizza personal"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="product-card__body">
+
+                        <h3>Pizza personal</h3>
+
+                        <p class="product-card__desc">
+                            Masa horneada, queso y salsa de tomate.
+                        </p>
+
+                        <div class="product-card__bottom">
+
+                            <span class="price">Bs 32</span>
+
+                            <div class="product-card__actions">
+
+                                <button
+                                    class="icon-btn"
+                                    data-favorite="p5"
+                                    aria-label="Añadir a favoritos">
+                                    ♡
+                                </button>
+
+                                <button
+                                    class="btn"
+                                    data-add="p5"
+                                    style="padding:8px 12px;font-size:.78rem">
+                                    Añadir
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer__grid">
+
+                <!-- INFORMACION DE LA TIENDA -->
+                <div>
+
+                    <div class="footer__brand">
+                        Suri's<span>OrderNow</span>
+                    </div>
+
+                    <p>
+                        Tu antojo, a un clic de distancia.
+                        Descubre sabores, elige tus favoritos y disfruta.
+                    </p>
+
+                </div>
+
+
+                <!-- ENLACES DE EXPLORACION -->
+                <div>
+
+                    <h3>Explora</h3>
+
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="ipad.html">Combos</a></li>
+                        <li><a href="iphone.html">Hamburguesas</a></li>
+                        <li><a href="mac.html">Bebidas y extras</a></li>
+                    </ul>
+
+                </div>
+
+
+                <!-- ENLACES DE CUENTA -->
+                <div>
+
+                    <h3>Mi cuenta</h3>
+
+                    <ul>
+                        <li><a href="login.html">Iniciar sesión</a></li>
+                        <li><a href="registro.html">Crear cuenta</a></li>
+                        <li><a href="favoritos.html">Favoritos</a></li>
+                        <li><a href="carrito.html">Carrito</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- DERECHOS -->
+            <div class="footer__bottom">
+
+                © 2026 Suri's OrderNow. Proyecto demostrativo de tienda online.
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- CONEXION CON JAVASCRIPT -->
+    <script src="scripts/main.js"></script>
+
+</body>
+</html>

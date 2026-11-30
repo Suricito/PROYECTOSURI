@@ -1,19 +1,139 @@
+/* ========================================
+   FUENTES DE GOOGLE
+======================================== */
+
 @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=Inter:wght@400;500;600;700;800&display=swap');
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
-a{color:inherit;text-decoration:none}
-button,input{font:inherit}
-button{cursor:pointer}
-img{display:block;max-width:100%}
-.container{width:min(var(--max),92%);margin-inline:auto}
-.page-main{min-height:60vh;padding:42px 0 70px}
-.eyebrow{font-size:.76rem;text-transform:uppercase;letter-spacing:.16em;font-weight:800;color:#8b7800}
-.section-heading{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:22px}
-.section-heading h2{font-size:clamp(1.55rem,3vw,2.1rem);line-height:1.15}
-.section-heading p{color:var(--muted);font-size:.94rem;margin-top:6px}
-.muted{color:var(--muted)}
-.text-center{text-align:center}
-.empty-state{padding:55px 20px;text-align:center;background:var(--soft);border-radius:var(--radius)}
-.empty-state .empty-icon{font-size:3rem;margin-bottom:12px}
-.empty-state h2{margin-bottom:8px}
+
+
+/* ========================================
+   VARIABLES GENERALES
+======================================== */
+
+:root {
+    --yellow: #ffda00;
+    --yellow-dark: #e6c400;
+    --ink: #111111;
+    --muted: #777777;
+    --soft: #f8f8f8;
+    --line: #e5e5e5;
+    --shadow: 0 5px 20px rgba(0, 0, 0, .08);
+    --radius: 16px;
+    --max: 1200px;
+}
+
+
+/* ========================================
+   CONFIGURACIÓN GENERAL
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Inter, Arial, sans-serif;
+    color: var(--ink);
+    background: #fff;
+    line-height: 1.55;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+
+/* ========================================
+   CONTENEDORES
+======================================== */
+
+.container {
+    width: min(var(--max), 92%);
+    margin-inline: auto;
+}
+
+.page-main {
+    min-height: 60vh;
+    padding: 42px 0 70px;
+}
+
+
+/* ========================================
+   TEXTOS Y TÍTULOS
+======================================== */
+
+.eyebrow {
+    font-size: .76rem;
+    text-transform: uppercase;
+    letter-spacing: .16em;
+    font-weight: 800;
+    color: #8b7800;
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    font-size: clamp(1.55rem, 3vw, 2.1rem);
+    line-height: 1.15;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: .94rem;
+    margin-top: 6px;
+}
+
+.muted {
+    color: var(--muted);
+}
+
+.text-center {
+    text-align: center;
+}
+
+
+/* ========================================
+   MENSAJES Y ESTADOS VACÍOS
+======================================== */
+
+.empty-state {
+    padding: 55px 20px;
+    text-align: center;
+    background: var(--soft);
+    border-radius: var(--radius);
+}
+
+.empty-state .empty-icon {
+    font-size: 3rem;
+    margin-bottom: 12px;
+}
+
+.empty-state h2 {
+    margin-bottom: 8px;
+}

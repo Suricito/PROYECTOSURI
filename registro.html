@@ -1,40 +1,251 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Crear cuenta | Suri's OrderNow</title><meta name="description" content="Suri's OrderNow, pide tus platos favoritos online.">
-<link rel="stylesheet" href="css/style.css"></head><body>
+<html lang="es">
 
-<header class="header">
- <div class="header__container">
-  <a href="index.html" class="header__logo"><span class="header__logo-white">Suri's</span><span class="header__logo-yellow">OrderNow</span></a>
-  <form class="header__search" id="searchForm">
-   <input class="header__search-input" id="searchInput" type="search" placeholder="Buscar restaurantes, platos o cocinas..." aria-label="Buscar productos">
-   <button class="header__search-button" type="submit" aria-label="Buscar"><svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="2.5"/><path d="M16 16L21 21" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
-  </form>
-  <nav class="header__actions">
-   <div class="header__auth"><a class="header__auth-link" href="login.html">Inicia sesión</a><span>|</span><a class="header__auth-link" href="registro.html">Regístrate</a></div>
-   <a class="header__icon" href="favoritos.html" aria-label="Favoritos">♡ <span>Favoritos</span></a>
-   <a class="header__icon" href="carrito.html" aria-label="Carrito">🛒 <span>Carrito</span><b class="header__cart-count" id="cartCount">0</b></a>
-  </nav>
- </div>
-</header>
-<nav class="main-nav"><div class="main-nav__inner">
- <a href="index.html">Inicio</a><a href="ipad.html">Combos</a><a href="iphone.html">Hamburguesas</a><a href="mac.html">Bebidas y extras</a><a href="favoritos.html">Mis favoritos</a>
-</div></nav>
-<main class="page-main"><div class="container">
-<div class="auth-wrap"><div class="container"><form class="form-card" id="registerForm">
-<span class="eyebrow">Únete a nosotros</span><h1>Crea tu cuenta</h1><p class="muted">Regístrate para guardar tus favoritos y pedidos.</p>
-<div class="form-group"><label for="fullName">Nombre completo</label><input class="form-control" id="fullName" type="text" placeholder="Tu nombre" required></div>
-<div class="form-group"><label for="registerEmail">Correo electrónico</label><input class="form-control" id="registerEmail" type="email" placeholder="tucorreo@ejemplo.com" required></div>
-<div class="form-group"><label for="registerPassword">Contraseña</label><input class="form-control" id="registerPassword" type="password" placeholder="Crea una contraseña" minlength="4" required></div>
-<button class="btn" type="submit">Crear cuenta</button><p class="form-note">¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a></p><div id="registerMessage" class="notice" hidden></div>
-</form></div></div>
-</div></main>
-<footer class="footer"><div class="container">
- <div class="footer__grid">
-  <div><div class="footer__brand">Suri's<span>OrderNow</span></div><p>Tu antojo, a un clic de distancia. Descubre sabores, elige tus favoritos y disfruta.</p></div>
-  <div><h3>Explora</h3><ul><li><a href="index.html">Inicio</a></li><li><a href="ipad.html">Combos</a></li><li><a href="iphone.html">Hamburguesas</a></li><li><a href="mac.html">Bebidas y extras</a></li></ul></div>
-  <div><h3>Mi cuenta</h3><ul><li><a href="login.html">Iniciar sesión</a></li><li><a href="registro.html">Crear cuenta</a></li><li><a href="favoritos.html">Favoritos</a></li><li><a href="carrito.html">Carrito</a></li></ul></div>
- </div><div class="footer__bottom">© 2026 Suri's OrderNow. Proyecto demostrativo de tienda online.</div>
-</div></footer>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<script src="scripts/main.js"></script></body></html>
+    <title>Crear cuenta | Suri's OrderNow</title>
+
+    <meta name="description" content="Suri's OrderNow, pide tus platos favoritos online.">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <div class="header__container">
+
+            <!-- LOGO -->
+            <a href="index.html" class="header__logo">
+                <span class="header__logo-white">Suri's</span>
+                <span class="header__logo-yellow">OrderNow</span>
+            </a>
+
+            <!-- BUSCADOR -->
+            <form class="header__search" id="searchForm">
+
+                <input
+                    class="header__search-input"
+                    id="searchInput"
+                    type="search"
+                    placeholder="Buscar restaurantes, platos o cocinas..."
+                    aria-label="Buscar productos"
+                >
+
+                <button
+                    class="header__search-button"
+                    type="submit"
+                    aria-label="Buscar"
+                >
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <circle
+                            cx="10.8"
+                            cy="10.8"
+                            r="6.8"
+                            stroke="currentColor"
+                            stroke-width="2.5"
+                        />
+
+                        <path
+                            d="M16 16L21 21"
+                            stroke="currentColor"
+                            stroke-width="2.5"
+                            stroke-linecap="round"
+                        />
+                    </svg>
+                </button>
+
+            </form>
+
+            <!-- ACCIONES DEL USUARIO -->
+            <nav class="header__actions">
+
+                <div class="header__auth">
+                    <a class="header__auth-link" href="login.html">
+                        Inicia sesión
+                    </a>
+
+                    <span>|</span>
+
+                    <a class="header__auth-link" href="registro.html">
+                        Regístrate
+                    </a>
+                </div>
+
+                <a class="header__icon" href="favoritos.html" aria-label="Favoritos">
+                    ♡ <span>Favoritos</span>
+                </a>
+
+                <a class="header__icon" href="carrito.html" aria-label="Carrito">
+                    🛒 <span>Carrito</span>
+                    <b class="header__cart-count" id="cartCount">0</b>
+                </a>
+
+            </nav>
+        </div>
+    </header>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav class="main-nav">
+        <div class="main-nav__inner">
+
+            <a href="index.html">Inicio</a>
+            <a href="ipad.html">Combos</a>
+            <a href="iphone.html">Hamburguesas</a>
+            <a href="mac.html">Bebidas y extras</a>
+            <a href="favoritos.html">Mis favoritos</a>
+
+        </div>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="page-main">
+        <div class="container">
+
+            <div class="auth-wrap">
+                <div class="container">
+
+                    <!-- FORMULARIO DE REGISTRO -->
+                    <form class="form-card" id="registerForm">
+
+                        <span class="eyebrow">Únete a nosotros</span>
+
+                        <h1>Crea tu cuenta</h1>
+
+                        <p class="muted">
+                            Regístrate para guardar tus favoritos y pedidos.
+                        </p>
+
+                        <!-- NOMBRE COMPLETO -->
+                        <div class="form-group">
+                            <label for="fullName">
+                                Nombre completo
+                            </label>
+
+                            <input
+                                class="form-control"
+                                id="fullName"
+                                type="text"
+                                placeholder="Tu nombre"
+                                required
+                            >
+                        </div>
+
+                        <!-- CORREO ELECTRÓNICO -->
+                        <div class="form-group">
+                            <label for="registerEmail">
+                                Correo electrónico
+                            </label>
+
+                            <input
+                                class="form-control"
+                                id="registerEmail"
+                                type="email"
+                                placeholder="tucorreo@ejemplo.com"
+                                required
+                            >
+                        </div>
+
+                        <!-- CONTRASEÑA -->
+                        <div class="form-group">
+                            <label for="registerPassword">
+                                Contraseña
+                            </label>
+
+                            <input
+                                class="form-control"
+                                id="registerPassword"
+                                type="password"
+                                placeholder="Crea una contraseña"
+                                minlength="4"
+                                required
+                            >
+                        </div>
+
+                        <!-- BOTÓN DE REGISTRO -->
+                        <button class="btn" type="submit">
+                            Crear cuenta
+                        </button>
+
+                        <!-- ENLACE A INICIO DE SESIÓN -->
+                        <p class="form-note">
+                            ¿Ya tienes cuenta?
+                            <a href="login.html">Inicia sesión</a>
+                        </p>
+
+                        <!-- MENSAJE DE RESPUESTA -->
+                        <div id="registerMessage" class="notice" hidden></div>
+
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer__grid">
+
+                <!-- INFORMACIÓN DE LA TIENDA -->
+                <div>
+
+                    <div class="footer__brand">
+                        Suri's<span>OrderNow</span>
+                    </div>
+
+                    <p>
+                        Tu antojo, a un clic de distancia.
+                        Descubre sabores, elige tus favoritos y disfruta.
+                    </p>
+
+                </div>
+
+                <!-- ENLACES DE NAVEGACIÓN -->
+                <div>
+
+                    <h3>Explora</h3>
+
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="ipad.html">Combos</a></li>
+                        <li><a href="iphone.html">Hamburguesas</a></li>
+                        <li><a href="mac.html">Bebidas y extras</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- ENLACES DE CUENTA -->
+                <div>
+
+                    <h3>Mi cuenta</h3>
+
+                    <ul>
+                        <li><a href="login.html">Iniciar sesión</a></li>
+                        <li><a href="registro.html">Crear cuenta</a></li>
+                        <li><a href="favoritos.html">Favoritos</a></li>
+                        <li><a href="carrito.html">Carrito</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <!-- DERECHOS -->
+            <div class="footer__bottom">
+                © 2026 Suri's OrderNow. Proyecto demostrativo de tienda online.
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- ARCHIVO JAVASCRIPT -->
+    <script src="scripts/main.js"></script>
+
+</body>
+</html>
