@@ -1,3 +1,4 @@
+ 
 <!DOCTYPE html>
 <html lang="es">
  
@@ -9,42 +10,61 @@
  
     <meta name="description" content="Suri's OrderNow, pide tus platos favoritos online.">
  
-    <!-- AQUI CONECTAS TU CSS -->
+    <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
- 
 </head>
  
 <body>
  
-    <!-- HEADER -->
+    <!-- ================================
+         HEADER
+    ================================= -->
+ 
     <header class="header">
  
         <div class="header__container">
  
+            <!-- LOGO -->
             <a href="index.html" class="header__logo">
                 <span class="header__logo-white">Suri's</span>
                 <span class="header__logo-yellow">OrderNow</span>
             </a>
  
             <!-- BUSCADOR -->
-            <form class="header__search" id="searchForm">
+            <form class="header__search"
+                  id="searchForm"
+                  action="buscar.html"
+                  method="GET">
  
                 <input
                     class="header__search-input"
                     id="searchInput"
+                    name="q"
                     type="search"
                     placeholder="Buscar restaurantes, platos o cocinas..."
-                    aria-label="Buscar productos">
+                    aria-label="Buscar productos"
+                    required>
  
-                <button class="header__search-button" type="submit" aria-label="Buscar">
+                <button
+                    class="header__search-button"
+                    type="submit"
+                    aria-label="Buscar">
  
                     <svg viewBox="0 0 24 24" fill="none">
-                        <circle cx="10.8" cy="10.8" r="6.8"
-                            stroke="currentColor" stroke-width="2.5"/>
  
-                        <path d="M16 16L21 21"
-                            stroke="currentColor" stroke-width="2.5"
+                        <circle
+                            cx="10.8"
+                            cy="10.8"
+                            r="6.8"
+                            stroke="currentColor"
+                            stroke-width="2.5"/>
+ 
+                        <path
+                            d="M16 16L21 21"
+                            stroke="currentColor"
+                            stroke-width="2.5"
                             stroke-linecap="round"/>
+ 
                     </svg>
  
                 </button>
@@ -69,12 +89,17 @@
                 </div>
  
                 <a class="header__icon" href="favoritos.html">
-                    ♡ <span>Favoritos</span>
+                    ♡
+                    <span>Favoritos</span>
                 </a>
  
                 <a class="header__icon" href="carrito.html">
-                    🛒 <span>Carrito</span>
+ 
+                    🛒
+                    <span>Carrito</span>
+ 
                     <b class="header__cart-count" id="cartCount">0</b>
+ 
                 </a>
  
             </nav>
@@ -84,15 +109,22 @@
     </header>
  
  
-    <!-- MENU DE NAVEGACION -->
+    <!-- ================================
+         MENU DE NAVEGACION
+    ================================= -->
+ 
     <nav class="main-nav">
  
         <div class="main-nav__inner">
  
-            <a href="index.html">Inicio</a>
+            <a href="index.html" class="active">Inicio</a>
+ 
             <a href="ipad.html">Combos</a>
+ 
             <a href="iphone.html">Hamburguesas</a>
+ 
             <a href="mac.html">Bebidas y extras</a>
+ 
             <a href="favoritos.html">Mis favoritos</a>
  
         </div>
@@ -100,18 +132,24 @@
     </nav>
  
  
-    <!-- CONTENIDO PRINCIPAL -->
+    <!-- ================================
+         CONTENIDO PRINCIPAL
+    ================================= -->
+ 
     <main class="page-main">
  
         <div class="container">
  
  
             <!-- PORTADA PRINCIPAL -->
+ 
             <section class="hero">
  
                 <div class="hero__copy">
  
-                    <span class="eyebrow">SABOR QUE LLEGA A TI</span>
+                    <span class="eyebrow">
+                        SABOR QUE LLEGA A TI
+                    </span>
  
                     <h1>
                         Tus antojos.
@@ -130,7 +168,8 @@
  
                 </div>
  
-                <div class="hero__image"
+                <div
+                    class="hero__image"
                     role="img"
                     aria-label="Comida deliciosa">
                 </div>
@@ -138,17 +177,26 @@
             </section>
  
  
-            <!-- CATEGORIAS -->
+            <!-- ================================
+                 CATEGORIAS
+            ================================= -->
+ 
             <section style="margin-top:48px">
  
                 <div class="section-heading">
  
                     <div>
-                        <span class="eyebrow">Explora el menú</span>
+ 
+                        <span class="eyebrow">
+                            Explora el menú
+                        </span>
  
                         <h2>¿Qué se te antoja hoy?</h2>
  
-                        <p>Elige una categoría y descubre algo rico.</p>
+                        <p>
+                            Elige una categoría y descubre algo rico.
+                        </p>
+ 
                     </div>
  
                 </div>
@@ -156,43 +204,67 @@
  
                 <div class="category-grid">
  
+                    <!-- HAMBURGUESAS -->
                     <a class="category-card" href="iphone.html">
+ 
                         <span class="category-card__icon">🍔</span>
  
                         <span>
+ 
                             <strong>Hamburguesas</strong>
+ 
                             <small>Clásicas y especiales</small>
+ 
                         </span>
+ 
                     </a>
  
  
+                    <!-- COMBOS -->
                     <a class="category-card" href="ipad.html">
+ 
                         <span class="category-card__icon">🍟</span>
  
                         <span>
+ 
                             <strong>Combos</strong>
+ 
                             <small>Todo en uno</small>
+ 
                         </span>
+ 
                     </a>
  
  
+                    <!-- BEBIDAS -->
                     <a class="category-card" href="mac.html">
+ 
                         <span class="category-card__icon">🥤</span>
  
                         <span>
+ 
                             <strong>Bebidas</strong>
+ 
                             <small>Para acompañar</small>
+ 
                         </span>
+ 
                     </a>
  
  
+                    <!-- POSTRES -->
                     <a class="category-card" href="mac.html">
+ 
                         <span class="category-card__icon">🍰</span>
  
                         <span>
+ 
                             <strong>Postres</strong>
+ 
                             <small>Un dulce final</small>
+ 
                         </span>
+ 
                     </a>
  
                 </div>
@@ -200,17 +272,26 @@
             </section>
  
  
-            <!-- PRODUCTOS RECOMENDADOS -->
+            <!-- ================================
+                 PRODUCTOS RECOMENDADOS
+            ================================= -->
+ 
             <section id="productos" style="margin-top:50px">
  
                 <div class="section-heading">
  
                     <div>
-                        <span class="eyebrow">Los favoritos</span>
+ 
+                        <span class="eyebrow">
+                            Los favoritos
+                        </span>
  
                         <h2>Recomendados para ti</h2>
  
-                        <p>Una selección para abrir el apetito.</p>
+                        <p>
+                            Una selección para abrir el apetito.
+                        </p>
+ 
                     </div>
  
                     <a class="btn btn--outline" href="iphone.html">
@@ -220,43 +301,58 @@
                 </div>
  
  
+                <!-- PRODUCTOS -->
                 <div class="product-grid">
  
  
                     <!-- PRODUCTO 1 -->
-                    <article class="product-card"
+ 
+                    <article
+                        class="product-card"
                         data-product-card
                         data-name="hamburguesa clásica">
  
                         <div class="product-card__image">
  
-                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
+                            <img
+                                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
                                 alt="Hamburguesa clásica"
                                 loading="lazy">
  
-                            <span class="product-card__tag">Más pedido</span>
+                            <span class="product-card__tag">
+                                Más pedido
+                            </span>
  
                         </div>
+ 
  
                         <div class="product-card__body">
  
                             <h3>Hamburguesa clásica</h3>
  
                             <p class="product-card__desc">
-                                Carne a la parrilla, queso, lechuga y salsa especial.
+                                Carne a la parrilla, queso,
+                                lechuga y salsa especial.
                             </p>
+ 
  
                             <div class="product-card__bottom">
  
-                                <span class="price">Bs 28</span>
+                                <span class="price">
+                                    Bs 28
+                                </span>
  
                                 <div class="product-card__actions">
  
-                                    <button class="icon-btn"
+                                    <button
+                                        class="icon-btn"
                                         data-favorite="p1"
-                                        aria-label="Añadir a favoritos">♡</button>
+                                        aria-label="Añadir a favoritos">
+                                        ♡
+                                    </button>
  
-                                    <button class="btn"
+                                    <button
+                                        class="btn"
                                         data-add="p1"
                                         style="padding:8px 12px;font-size:.78rem">
                                         Añadir
@@ -271,97 +367,52 @@
                     </article>
  
  
+ 
                     <!-- PRODUCTO 2 -->
-                    <article class="product-card"
+ 
+                    <article
+                        class="product-card"
                         data-product-card
                         data-name="doble cheeseburger">
  
                         <div class="product-card__image">
  
-                            <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433a?auto=format&fit=crop&w=800&q=80"
+                            <img
+                                src="https://images.unsplash.com/photo-1553979459-d2229ba7433a?auto=format&fit=crop&w=800&q=80"
                                 alt="Doble cheeseburger"
                                 loading="lazy">
  
-                            <span class="product-card__tag">Favorito</span>
+                            <span class="product-card__tag">
+                                Favorito
+                            </span>
  
                         </div>
+ 
  
                         <div class="product-card__body">
  
                             <h3>Doble cheeseburger</h3>
  
                             <p class="product-card__desc">
-                                Doble carne, doble queso y pan tostado.
+                                Doble carne, doble queso
+                                y pan tostado.
                             </p>
+ 
  
                             <div class="product-card__bottom">
  
-                                <span class="price">Bs 38</span>
+                                <span class="price">
+                                    Bs 38
+                                </span>
  
                                 <div class="product-card__actions">
  
-                                    <button class="icon-btn"
+                                    <button
+                                        class="icon-btn"
                                         data-favorite="p2"
-                                        aria-label="Añadir a favoritos">♡</button>
- 
-                                    <button class="btn"
-                                        data-add="p2"
-                                        style="padding:8px 12px;font-size:.78rem">
-                                        Añadir
+                                        aria-label="Añadir a favoritos">
+                                        ♡
                                     </button>
  
-                                </div>
- 
-                            </div>
- 
-                        </div>
- 
-                    </article>
- 
- 
-                    <!-- PRODUCTO 3 -->
-                    <article class="product-card"
-                        data-product-card
-                        data-name="papas crocantes">
- 
-                        <div class="product-card__image">
- 
-                            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80"
-                                alt="Papas crocantes"
-                                loading="lazy">
- 
-                        </div>
- 
-                        <div class="product-card__body">
- 
-                            <h3>Papas crocantes</h3>
- 
-                            <p class="product-card__desc">
-                                Papas doradas con el toque de la casa.
-                            </p>
- 
-                            <div class="product-card__bottom">
- 
-                                <span class="price">Bs 15</span>
- 
-                                <div class="product-card__actions">
- 
-                                    <button class="icon-btn"
-                                        data-favorite="p3"
-                                        aria-label="Añadir a favoritos">♡</button>
- 
-                                    <button class="btn"
-                                        data-add="p3"
-                                        style="padding:8px 12px;font-size:.78rem">
-                                        Añadir
-                                    </button>
- 
-                                </div>
- 
-                            </div>
- 
-                        </div>
- 
-                    </article>
-                    <ar></ar>
+          
  

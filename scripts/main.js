@@ -567,30 +567,27 @@ function renderFavorites() {
 
 }
 
-
 /* ==========================================
    10. BUSCADOR DE PRODUCTOS
 ========================================== */
-
+ 
 function searchProducts() {
-
+ 
     const input = document.getElementById('searchInput');
-
+ 
     if (!input) return;
-
-    const q = input.value.trim().toLowerCase();
-
-    document.querySelectorAll('[data-product-card]').forEach(card => {
-
-        const name = card.dataset.name.toLowerCase();
-
-        card.style.display = name.includes(q) ? '' : 'none';
-
-    });
-
+ 
+    const query = input.value.trim();
+ 
+    if (!query) {
+        input.focus();
+        return;
+    }
+ 
+    window.location.href =
+        'buscar.html?q=' + encodeURIComponent(query);
+ 
 }
-
-
 /* ==========================================
    11. FILTROS DE PRODUCTOS
 ========================================== */
