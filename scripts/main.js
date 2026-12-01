@@ -26,7 +26,7 @@ const PRODUCTS = [
         description: 'Doble carne, doble queso y pan tostado.',
         price: 38,
         category: 'hamburguesa',
-        image: 'https://delivery.labirrabar.cl/pedir/categoria/burgers/ZwK58xf4NtnadtvKm/p/tCvs297QkvB76dLek/cheeseburger-doble'
+        image: 'https://delivery.labirrabar.cl/pedir/tCvs297QkvB76dLek/cheeseburger-doble'
     },
 
     {
