@@ -13,7 +13,7 @@ const PRODUCTS = [
 
     {
         id: 'p1',
-        name: 'Hamburguesa clásica',
+        name: 'Hamburguesa Clásica',
         description: 'Carne a la parrilla, queso, lechuga y salsa especial.',
         price: 28,
         category: 'hamburguesa',
@@ -22,7 +22,7 @@ const PRODUCTS = [
 
     {
         id: 'p2',
-        name: 'Doble cheeseburger',
+        name: 'Doble Cheeseburger',
         description: 'Doble carne, doble queso y pan tostado.',
         price: 38,
         category: 'hamburguesa',
